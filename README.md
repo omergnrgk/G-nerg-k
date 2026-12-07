@@ -1,2 +1,2 @@
-# G-nerg-k
-Studio
+# Gunergok
+Studıo
